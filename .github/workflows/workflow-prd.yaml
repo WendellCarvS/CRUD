@@ -1,6 +1,6 @@
 name: Continuos Integration
 
-On:
+on:
    pull_request:
       branches:
          ['main']
